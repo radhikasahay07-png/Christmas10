@@ -21,6 +21,7 @@ header h1,
 header p,
 footer p {
     margin: 4px 0;
+    color: #eedbb8;
 }
  
 aside {
@@ -200,4 +201,10 @@ figcaption {
     text-decoration: none;
     font-weight: bold;
     font-size: 0.8rem;
+}
+audio-visualizer {
+    display: rgb(134, 54, 134);
+    width: 100%;
+    height: 40px;
+    margin-top: 6px;
 }
